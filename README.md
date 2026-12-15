@@ -25,22 +25,16 @@ Search any GitHub username and instantly see their profile, stats, top languages
 
 ## 🚀 Getting Started
 
-```bash
 npm install
 npm run dev
-```
-
-Open the URL Vite prints and search for a username.
 
 ## 📁 Structure
 
-```
 src/
 ├── App.jsx    # fetching logic + UI
 ├── App.css    # component styles
 ├── index.css  # theme variables (dark + yellow)
 └── main.jsx   # entry point
-```
 
 ## 💡 What I learned
 
@@ -49,4 +43,5 @@ src/
 - Handling loading and error states
 - Deriving data such as total stars and language share with `reduce`
 
-> Note: without a token, the GitHub API allows 60 requests per hour per IP.
+
+If you already created the repo **with** a README ticked, tell me and I'll handle it so the push still works. Otherwise reply **"created"** once the empty repo exists, and I'll push.
